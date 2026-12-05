@@ -1,0 +1,142 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="aimzEeMVaFpfE11w3gQn">
+    <mxGraphModel dx="1209" dy="881" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-15" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#D9C8F0);fontColor=light-dark(#000000,#000000);" value="Charging Port" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-16" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#D9C8F0);fontColor=light-dark(#000000,#000000);" value="On-board Charger (AC–DC)" vertex="1">
+          <mxGeometry height="60" width="120" x="238" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-18" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFC98A);fontColor=light-dark(#000000,#000000);" value="Motor Controller / Inverter" vertex="1">
+          <mxGeometry height="60" width="120" x="554" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-19" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-36" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#d80073;strokeColor=light-dark(#A50040,#FF0000);dashed=1;fontColor=light-dark(#000000,#000000);exitX=0.672;exitY=0.973;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="-0.2956" as="geometry">
+            <Array as="points">
+              <mxPoint x="793.8" y="524" />
+              <mxPoint x="434" y="524" />
+            </Array>
+            <mxPoint x="794" y="510" as="sourcePoint" />
+            <mxPoint x="434" y="504" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFC98A);fontColor=light-dark(#000000,#000000);" value="BLDC Motor (3 kW Peak)" vertex="1">
+          <mxGeometry height="60" width="120" x="712" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-17" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-24" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.431;entryY=-0.006;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-8">
+          <mxGeometry relative="1" x="-0.1955" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="570" />
+              <mxPoint x="294.8" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-25" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.442;entryY=0.167;entryDx=0;entryDy=0;startArrow=classic;startFill=1;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-9">
+          <mxGeometry relative="1" x="-0.0862" as="geometry">
+            <mxPoint x="456" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#BFE8B8);fontColor=light-dark(#000000,#000000);" value="Battery Pack ( LI-ion, 60 V, 2–3 kWh)" vertex="1">
+          <mxGeometry height="60" width="120" x="396" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#BBD9F2);fontColor=light-dark(#000000,#000000);" value="Final Drive&amp;nbsp;&lt;div&gt;Rear Wheel&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="870" y="444" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFF2A8);fontColor=light-dark(#000000,#000000);" value="12V Loads&lt;div&gt;(Lights,Display)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-20" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFF2A8);fontColor=light-dark(#000000,#000000);" value="DC-DC Converter&lt;div&gt;(60V to 12V)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="243" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-29" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;startArrow=classic;startFill=1;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-12">
+          <mxGeometry relative="1" x="-0.0418" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="650" />
+              <mxPoint x="540" y="346.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#BFE8B8);fontColor=light-dark(#000000,#000000);" value="Battery Management Systen&amp;nbsp;&lt;div&gt;(BMS)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="407" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-32" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="614" y="590" />
+              <mxPoint x="614" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-33" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="570" />
+              <mxPoint x="486" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFF2A8);fontColor=light-dark(#000000,#000000);" value="Thermal Management" vertex="1">
+          <mxGeometry height="60" width="120" x="570" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-26" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=light-dark(#000000,#000000);">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#D9C8F0);fontColor=light-dark(#000000,#000000);" value="DC Fast Charge Port" vertex="1">
+          <mxGeometry height="60" width="120" x="238" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-34" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="614" y="390" />
+              <mxPoint x="614" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#FFF2A8);fontColor=light-dark(#000000,#000000);" value="Vehicle Control Unit&lt;div&gt;(VCU)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="93" width="120" x="550" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-30" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.187;entryY=0.01;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;flipH=1;legacyAnchorPoints=0;fillColor=light-dark(#FFFFFF,#FFF2A8);fontColor=light-dark(#000000,#000000);" value="Throttle and Break Inputs" vertex="1">
+          <mxGeometry height="60" width="120" x="450" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-31" edge="1" parent="1" source="aOKdEKMDT3vQIFpg_qnD-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;fontColor=light-dark(#000000,#000000);" target="aOKdEKMDT3vQIFpg_qnD-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;flipH=1;legacyAnchorPoints=0;fillColor=light-dark(#FFFFFF,#FFF2A8);fontColor=light-dark(#000000,#000000);" value="Sensors&lt;div&gt;(Speed , Temperature, Current)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="134" x="674" y="189" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1&gt;SYSTEM ARCHITECTURE: ELECTRIC SCOOTER POWERTRAIN (CAPSTONE PROJRCT)&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="10" width="562" x="304" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="aOKdEKMDT3vQIFpg_qnD-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;fontColor=light-dark(#000000,#FF3333);" value="Regenerative Braking Energy" vertex="1">
+          <mxGeometry height="30" width="169" x="663" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
